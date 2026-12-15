@@ -1,0 +1,11 @@
+{
+  "fixture_proteins": 240,
+  "fixture_samples": 36,
+  "planted_shape_shift_proteins": 12,
+  "planted_abundance_only_proteins": 12,
+  "median_fraction_shift_planted_shape": 3.181223583616667,
+  "median_fraction_shift_abundance_only": 0.028615927666663765,
+  "mean_absolute_centered_delta_shape": 0.559884118108179,
+  "mean_absolute_centered_delta_abundance": 0.046271971209413475,
+  "note": "Fixture arithmetic in Python; not R MR, SVM or enrichment validation."
+}

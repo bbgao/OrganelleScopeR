@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite OrganelleScopeR and record the software version used."
+type: software
+title: "OrganelleScopeR"
+version: 1.0.0
+authors:
+  - family-names: Gao
+    given-names: Benbo
+license: MIT

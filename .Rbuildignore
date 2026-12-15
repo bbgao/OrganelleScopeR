@@ -1,0 +1,13 @@
+^OrganelleScopeR\.Rproj$
+^\.Rproj\.user$
+^\.github$
+^app\.R$
+^install_dependencies\.R$
+^tools$
+^README\.md$
+^RELEASE_VALIDATION\.md$
+^LICENSE\.md$
+^CITATION\.cff$
+^manuscript$
+^figures$
+^.*\.tar\.gz$

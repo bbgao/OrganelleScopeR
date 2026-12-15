@@ -1,0 +1,1 @@
+Synthetic fixture: 240 artificial proteins; 2 conditions; 3 matched replicate pairs; 6 fractions; 36 samples. SYN identifiers are invented, not organism genes. Shape shifts are planted in P00001-P00012; additive abundance shifts in P00061-P00072. No missing values. Not a biological validation dataset. Generator: tools/generate_example.py. Seed 1701, NumPy PCG64.

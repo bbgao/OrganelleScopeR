@@ -1,0 +1,49 @@
+Package: OrganelleScopeR
+Type: Package
+Title: Interactive Analysis of Fractionation Based Spatial Proteomics
+Version: 1.0.0
+Authors@R: person("Benbo", "Gao", email = "gaobenbo@gmail.com", role = c("aut", "cre"))
+Description: Provides a Shiny application and programmatic functions for
+    validating fractionation-based proteomics data, integrating localization
+    annotations, exploring profiles, screening protein redistribution,
+    comparing reference-centroid assignments, calculating fraction-pair shifts,
+    and performing local gene-set enrichment. Includes synthetic example data
+    and exports analysis settings, result tables and session information.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.2.0)
+Imports:
+    shiny (>= 1.8.0),
+    DT,
+    dplyr (>= 1.1.0),
+    tidyr,
+    tibble,
+    ggplot2 (>= 3.4.0),
+    plotly,
+    readr,
+    stringr,
+    ggalluvial,
+    rlang,
+    MASS,
+    withr,
+    stats,
+    utils,
+    graphics,
+    grDevices,
+    tools
+Suggests:
+    rrcov,
+    e1071,
+    Rtsne,
+    umap,
+    fgsea,
+    AnnotationDbi,
+    GO.db,
+    org.Mm.eg.db,
+    org.Hs.eg.db,
+    org.Rn.eg.db,
+    pRoloc,
+    pkgload,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+NeedsCompilation: no

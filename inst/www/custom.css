@@ -1,0 +1,13 @@
+body { font-size: 14px; }
+.navbar { margin-bottom: 14px; }
+.well { background: #f8f9fb; border-color: #e2e6ea; }
+.small-note { color: #6c757d; font-size: 12px; }
+.metric-card {
+  border: 1px solid #e2e6ea;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 6px 0;
+  background: #ffffff;
+}
+.metric-value { font-size: 22px; font-weight: 700; }
+.metric-label { color: #6c757d; }

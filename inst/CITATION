@@ -1,0 +1,2 @@
+bibentry("Manual", title = "OrganelleScopeR: Interactive Analysis of Fractionation Based Spatial Proteomics",
+  author = person("Benbo", "Gao"), year = "2026", note = "R package version 1.0.0")
