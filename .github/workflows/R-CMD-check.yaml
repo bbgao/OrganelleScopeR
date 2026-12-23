@@ -8,9 +8,11 @@ jobs:
       fail-fast: false
       matrix:
         config:
-          # Bioconductor 3.23's unpatched BiocParallel 1.46.0 needs Boost 1.87.
-          - {os: ubuntu-latest, r: release, extra: 'BH@1.87.0-1'}
-          - {os: ubuntu-latest, r: devel}
+          # The Linux binary/source mirrors lag the upstream Boost 1.93 fix.
+          # Use the exact official BiocParallel 1.48.1 fix commit for CI only.
+          # Remove these overrides when the mirrors provide a compatible build.
+          - {os: ubuntu-latest, r: release, extra: 'Bioconductor/BiocParallel@77c151e3475aea166d7aff744aca887727a7d1f6'}
+          - {os: ubuntu-latest, r: devel, extra: 'Bioconductor/BiocParallel@77c151e3475aea166d7aff744aca887727a7d1f6'}
           - {os: windows-latest, r: release}
           - {os: macos-latest, r: release}
     runs-on: ${{ matrix.config.os }}
