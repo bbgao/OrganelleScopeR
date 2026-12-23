@@ -27,7 +27,26 @@ jobs:
           use-public-rspm: true
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::rcmdcheck, any::rrcov, any::e1071, any::testthat ${{ matrix.config.extra }}
+          # Install all OrganelleScopeR Suggests explicitly, but not optional
+          # dependencies of CI tools or the pinned BiocParallel (e.g. Rmpi).
+          # Keep this list synchronized with DESCRIPTION.
+          dependencies: '"hard"'
+          extra-packages: |
+            any::rcmdcheck
+            any::rrcov
+            any::e1071
+            any::Rtsne
+            any::umap
+            any::fgsea
+            any::AnnotationDbi
+            any::GO.db
+            any::org.Mm.eg.db
+            any::org.Hs.eg.db
+            any::org.Rn.eg.db
+            any::pRoloc
+            any::pkgload
+            any::testthat
+            ${{ matrix.config.extra }}
           needs: check
           # Refresh dependencies to pick up BiocParallel's upstream BH 1.93 fix.
           # https://github.com/Bioconductor/BiocParallel/issues/290
