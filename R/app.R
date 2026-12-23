@@ -1,3 +1,15 @@
+# =============================================================================
+# File: R/app.R
+# Project: OrganelleScopeR
+# Version: 1.0.0
+# Date: 2026-12-23
+# Author: Benbo Gao <gaobenbo@gmail.com>
+# Organization: Biomedical Research Center of Sir Run Run Shaw Hospital,
+#   Zhejiang University School of Medicine, Hangzhou 310016
+# Copyright (c) 2026 Benbo Gao. Licensed under the MIT License.
+# Purpose: Top-level Shiny application UI, server, and launcher.
+# =============================================================================
+
 app_ui <- function() {
   shiny::fluidPage(
     shiny::tags$head(shiny::tags$style(shiny::HTML(".shiny-output-error-validation{color:#855e14} .container-fluid{max-width:1600px} .shiny-notification{font-size:14px}"))),

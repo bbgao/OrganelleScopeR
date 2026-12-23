@@ -1,3 +1,15 @@
+# =============================================================================
+# File: R/utils_fraction_shift.R
+# Project: OrganelleScopeR
+# Version: 1.0.0
+# Date: 2026-12-23
+# Author: Benbo Gao <gaobenbo@gmail.com>
+# Organization: Biomedical Research Center of Sir Run Run Shaw Hospital,
+#   Zhejiang University School of Medicine, Hangzhou 310016
+# Copyright (c) 2026 Benbo Gao. Licensed under the MIT License.
+# Purpose: Fraction shift calculation utilities.
+# =============================================================================
+
 get_mouse_mito_markers <- function() {
   list(
     Outer_membrane = c("Tomm20", "Tomm22", "Tomm40", "Vdac1", "Vdac2", "Vdac3", "Mfn1", "Mfn2", "Fis1", "Mff"),

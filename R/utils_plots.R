@@ -1,3 +1,15 @@
+# =============================================================================
+# File: R/utils_plots.R
+# Project: OrganelleScopeR
+# Version: 1.0.0
+# Date: 2026-12-23
+# Author: Benbo Gao <gaobenbo@gmail.com>
+# Organization: Biomedical Research Center of Sir Run Run Shaw Hospital,
+#   Zhejiang University School of Medicine, Hangzhou 310016
+# Copyright (c) 2026 Benbo Gao. Licensed under the MIT License.
+# Purpose: Visualization functions for organelle proteomics.
+# =============================================================================
+
 make_ordered_fraction_factor <- function(x) {
   if (is.factor(x)) return(factor(as.character(x), levels = levels(x), ordered = TRUE))
   chars <- as.character(x)

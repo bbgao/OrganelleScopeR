@@ -1,3 +1,15 @@
+# =============================================================================
+# File: R/mod_protein_lookup.R
+# Project: OrganelleScopeR
+# Version: 1.0.0
+# Date: 2026-12-23
+# Author: Benbo Gao <gaobenbo@gmail.com>
+# Organization: Biomedical Research Center of Sir Run Run Shaw Hospital,
+#   Zhejiang University School of Medicine, Hangzhou 310016
+# Copyright (c) 2026 Benbo Gao. Licensed under the MIT License.
+# Purpose: Shiny module for protein exploration and lookup.
+# =============================================================================
+
 mod_protein_explorer_ui <- function(id) {
   ns <- shiny::NS(id)
 

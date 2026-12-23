@@ -1,3 +1,15 @@
+# =============================================================================
+# File: R/utils_enrichment.R
+# Project: OrganelleScopeR
+# Version: 1.0.0
+# Date: 2026-12-23
+# Author: Benbo Gao <gaobenbo@gmail.com>
+# Organization: Biomedical Research Center of Sir Run Run Shaw Hospital,
+#   Zhejiang University School of Medicine, Hangzhou 310016
+# Copyright (c) 2026 Benbo Gao. Licensed under the MIT License.
+# Purpose: Local gene-set enrichment utilities.
+# =============================================================================
+
 prepare_mr_table_for_enrichment <- function(mr_result) {
   gene_col <- guess_column(mr_result, c("Gene.Name", "gene_symbol"))
   if (is.null(gene_col)) stop("MR results need a gene-symbol column for enrichment.", call. = FALSE)

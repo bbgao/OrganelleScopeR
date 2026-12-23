@@ -1,3 +1,15 @@
+# =============================================================================
+# File: tests/testthat/test-contracts.R
+# Project: OrganelleScopeR
+# Version: 1.0.0
+# Date: 2026-12-23
+# Author: Benbo Gao <gaobenbo@gmail.com>
+# Organization: Biomedical Research Center of Sir Run Run Shaw Hospital,
+#   Zhejiang University School of Medicine, Hangzhou 310016
+# Copyright (c) 2026 Benbo Gao. Licensed under the MIT License.
+# Purpose: Test data contracts and input alignment.
+# =============================================================================
+
 test_that("prepared metadata are aligned by keys, not row position", {
   b <- load_example_data()
   b$pheno_df <- b$pheno_df[rev(seq_len(nrow(b$pheno_df))), ]

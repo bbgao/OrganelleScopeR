@@ -1,3 +1,15 @@
+# =============================================================================
+# File: R/utils_analysis.R
+# Project: OrganelleScopeR
+# Version: 1.0.0
+# Date: 2026-12-23
+# Author: Benbo Gao <gaobenbo@gmail.com>
+# Organization: Biomedical Research Center of Sir Run Run Shaw Hospital,
+#   Zhejiang University School of Medicine, Hangzhou 310016
+# Copyright (c) 2026 Benbo Gao. Licensed under the MIT License.
+# Purpose: Analysis functions for localization and protein redistribution.
+# =============================================================================
+
 standardize_location <- function(x) {
   x <- as.character(x)
   x[is.na(x)] <- "Unknown"
