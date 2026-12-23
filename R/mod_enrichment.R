@@ -8,7 +8,7 @@ mod_enrichment_ui <- function(id) {
     shiny::sliderInput(ns("padj"), "Adjusted P cutoff", 0.001, 1, 0.05, step = 0.001),
     shiny::sliderInput(ns("show_n"), "Displayed terms", 5, 50, 20),
     shiny::actionButton(ns("run"), "Run enrichment", class = "btn-primary"),
-    shiny::helpText("GSEA tests enrichment at the high-movement end of M × max(R, 0). It does not infer pathway activation or the direction of protein movement.")),
+    shiny::helpText("GSEA tests enrichment at the high-movement end of M \u00d7 max(R, 0). It does not infer pathway activation or the direction of protein movement.")),
     shiny::mainPanel(shiny::tabsetPanel(
       shiny::tabPanel("Dotplot", plotly::plotlyOutput(ns("dotplot"), height = "580px")),
       shiny::tabPanel("Table", DT::DTOutput(ns("table"))))))

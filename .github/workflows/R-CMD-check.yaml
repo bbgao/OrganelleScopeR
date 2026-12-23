@@ -8,7 +8,8 @@ jobs:
       fail-fast: false
       matrix:
         config:
-          - {os: ubuntu-latest, r: release}
+          # Bioconductor 3.23's unpatched BiocParallel 1.46.0 needs Boost 1.87.
+          - {os: ubuntu-latest, r: release, extra: 'BH@1.87.0-1'}
           - {os: ubuntu-latest, r: devel}
           - {os: windows-latest, r: release}
           - {os: macos-latest, r: release}
@@ -24,12 +25,12 @@ jobs:
           use-public-rspm: true
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::rcmdcheck, any::rrcov, any::e1071, any::testthat
+          extra-packages: any::rcmdcheck, any::rrcov, any::e1071, any::testthat ${{ matrix.config.extra }}
           needs: check
           # Refresh dependencies to pick up BiocParallel's upstream BH 1.93 fix.
           # https://github.com/Bioconductor/BiocParallel/issues/290
           upgrade: 'TRUE'
-          cache-version: '2'
+          cache-version: '3'
       - uses: r-lib/actions/check-r-package@v2
         with:
           error-on: '"warning"'
